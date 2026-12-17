@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-17T02:11:43.651110+00:00",
+  "generated_at": "2026-12-17T09:35:08.386907+00:00",
   "funnel": {
     "total": 4701,
     "first_payment": 1050,
-    "active": 537,
-    "open_conversations": 14
+    "active": 536,
+    "open_conversations": 13
   },
   "totals": {
-    "gmv": 20994946.0,
-    "shipments": 410575,
-    "revenue_ctt": 860133.0,
-    "mrr": 56954,
-    "paid_orders": 449119,
+    "gmv": 20987422.0,
+    "shipments": 410022,
+    "revenue_ctt": 860753.0,
+    "mrr": 56884,
+    "paid_orders": 448768,
     "companies_scanned": 4701
   },
   "open_conversations_list": [
     {
-      "id": "215477333720859",
+      "id": "215477333354487",
       "state": "open",
-      "author": "Knee Strap",
-      "preview": "Uma nova forma revolucionária de aliviar a dor no joelho. A joelheira Knee Strap é simples, prática e confortável de usa"
+      "author": "Luiz Gustavo Pereira",
+      "preview": "Boa tarde. Já é a terceira vez que agendo uma recolha e ninguém aparece."
     },
     {
       "id": "215477313735047",
@@ -28,16 +28,10 @@
       "preview": "Boa tarde. Quando posso instalar a App CTT Expresso?"
     },
     {
-      "id": "215477333354487",
+      "id": "215477305942115",
       "state": "open",
-      "author": "Luiz Gustavo Pereira",
-      "preview": "Boa tarde. Já é a terceira vez que agendo uma recolha e ninguém aparece."
-    },
-    {
-      "id": "215477333318536",
-      "state": "open",
-      "author": "3-Piece Knife Set",
-      "preview": "A TUA FACA É REALMENTE TÃO AFIADA?  Aço premium. 15°. Três facas para uma cozinha que vais querer mostrar. \n\n  TESTA O S"
+      "author": "Angela Fonseca Anciaes",
+      "preview": "Bom diaDia 18 renova o contrato. É automático? Como faço para cancelar e fechar o site? E o saldo q tenho o que acontece"
     },
     {
       "id": "215477328188294",
@@ -62,6 +56,12 @@
       "state": "open",
       "author": "Aida Marques",
       "preview": "boa tarde o dominio expirou o que faco? renovei emails"
+    },
+    {
+      "id": "215474708059713",
+      "state": "open",
+      "author": "João Baptista",
+      "preview": "Hi CTT Team,I was wondering why no images are being pulled from our shop when I share a link to a product page. \nE.g. I "
     }
   ],
   "conv_by_year": {
@@ -71,7 +71,7 @@
     "2023": 3405,
     "2024": 4017,
     "2025": 3032,
-    "2026": 2393
+    "2026": 2394
   },
   "q1_by_year": {
     "2024": 1020,
@@ -79,149 +79,149 @@
     "2026": 706
   },
   "cohorts": {
-    "2020": {
-      "count": 17,
-      "gmv": 1782089.0,
-      "gmv_avg": 104829.0,
-      "shipments": 44520,
-      "monthly_spend_total": 2608,
-      "monthly_spend_avg": 153.0,
-      "revenue_ctt": 21742.0,
-      "revenue_ctt_avg": 1279.0,
-      "annual": 10,
-      "annual_rate": 58.8,
-      "custom_domain": 15,
-      "custom_domain_rate": 88.2,
-      "first_payments": 16,
-      "conversion_rate": 94.1,
-      "avg_days_to_fp": 59.0
+    "2025": {
+      "count": 125,
+      "gmv": 419954.0,
+      "gmv_avg": 3360.0,
+      "shipments": 1027,
+      "monthly_spend_total": 936,
+      "monthly_spend_avg": 7.0,
+      "revenue_ctt": 6692.0,
+      "revenue_ctt_avg": 54.0,
+      "annual": 6,
+      "annual_rate": 4.8,
+      "custom_domain": 16,
+      "custom_domain_rate": 12.8,
+      "first_payments": 23,
+      "conversion_rate": 18.4,
+      "avg_days_to_fp": 44.0
     },
-    "2021": {
-      "count": 11,
-      "gmv": 1580767.0,
-      "gmv_avg": 143706.0,
-      "shipments": 26997,
-      "monthly_spend_total": 1981,
-      "monthly_spend_avg": 180.0,
-      "revenue_ctt": 11301.0,
-      "revenue_ctt_avg": 1027.0,
-      "annual": 7,
-      "annual_rate": 63.6,
-      "custom_domain": 10,
-      "custom_domain_rate": 90.9,
-      "first_payments": 11,
-      "conversion_rate": 100.0,
-      "avg_days_to_fp": 100.0
+    "2020": {
+      "count": 22,
+      "gmv": 5046227.0,
+      "gmv_avg": 229374.0,
+      "shipments": 56431,
+      "monthly_spend_total": 3339,
+      "monthly_spend_avg": 152.0,
+      "revenue_ctt": 29755.0,
+      "revenue_ctt_avg": 1352.0,
+      "annual": 15,
+      "annual_rate": 68.2,
+      "custom_domain": 17,
+      "custom_domain_rate": 77.3,
+      "first_payments": 21,
+      "conversion_rate": 95.5,
+      "avg_days_to_fp": 52.0
     },
     "2024": {
       "count": 128,
-      "gmv": 932238.0,
-      "gmv_avg": 7283.0,
-      "shipments": 14300,
-      "monthly_spend_total": 3089,
-      "monthly_spend_avg": 24.0,
-      "revenue_ctt": 14563.0,
+      "gmv": 1543711.0,
+      "gmv_avg": 12060.0,
+      "shipments": 93675,
+      "monthly_spend_total": 2638,
+      "monthly_spend_avg": 21.0,
+      "revenue_ctt": 14602.0,
       "revenue_ctt_avg": 114.0,
-      "annual": 12,
-      "annual_rate": 9.4,
+      "annual": 11,
+      "annual_rate": 8.6,
       "custom_domain": 26,
       "custom_domain_rate": 20.3,
       "first_payments": 28,
       "conversion_rate": 21.9,
-      "avg_days_to_fp": 41.0
-    },
-    "2025": {
-      "count": 128,
-      "gmv": 123073.0,
-      "gmv_avg": 962.0,
-      "shipments": 2505,
-      "monthly_spend_total": 1379,
-      "monthly_spend_avg": 11.0,
-      "revenue_ctt": 8941.0,
-      "revenue_ctt_avg": 70.0,
-      "annual": 7,
-      "annual_rate": 5.5,
-      "custom_domain": 18,
-      "custom_domain_rate": 14.1,
-      "first_payments": 26,
-      "conversion_rate": 20.3,
-      "avg_days_to_fp": 37.0
+      "avg_days_to_fp": 36.0
     },
     "2022": {
       "count": 17,
-      "gmv": 663317.0,
-      "gmv_avg": 39019.0,
-      "shipments": 20242,
-      "monthly_spend_total": 1716,
-      "monthly_spend_avg": 101.0,
-      "revenue_ctt": 13337.0,
-      "revenue_ctt_avg": 785.0,
-      "annual": 9,
-      "annual_rate": 52.9,
+      "gmv": 312865.0,
+      "gmv_avg": 18404.0,
+      "shipments": 7527,
+      "monthly_spend_total": 874,
+      "monthly_spend_avg": 51.0,
+      "revenue_ctt": 14517.0,
+      "revenue_ctt_avg": 854.0,
+      "annual": 6,
+      "annual_rate": 35.3,
       "custom_domain": 13,
       "custom_domain_rate": 76.5,
       "first_payments": 14,
       "conversion_rate": 82.4,
-      "avg_days_to_fp": 40.0
+      "avg_days_to_fp": 64.0
     },
-    "2026": {
-      "count": 95,
-      "gmv": 26554.0,
-      "gmv_avg": 280.0,
-      "shipments": 441,
-      "monthly_spend_total": 515,
-      "monthly_spend_avg": 5.0,
-      "revenue_ctt": 1510.0,
-      "revenue_ctt_avg": 16.0,
-      "annual": 1,
-      "annual_rate": 1.1,
-      "custom_domain": 4,
-      "custom_domain_rate": 4.2,
-      "first_payments": 8,
-      "conversion_rate": 8.4,
-      "avg_days_to_fp": 21.0
+    "2021": {
+      "count": 13,
+      "gmv": 1688361.0,
+      "gmv_avg": 129874.0,
+      "shipments": 32676,
+      "monthly_spend_total": 1941,
+      "monthly_spend_avg": 149.0,
+      "revenue_ctt": 14085.0,
+      "revenue_ctt_avg": 1083.0,
+      "annual": 7,
+      "annual_rate": 53.8,
+      "custom_domain": 11,
+      "custom_domain_rate": 84.6,
+      "first_payments": 13,
+      "conversion_rate": 100.0,
+      "avg_days_to_fp": 94.0
     },
     "2023": {
       "count": 24,
-      "gmv": 736075.0,
-      "gmv_avg": 30670.0,
-      "shipments": 13870,
-      "monthly_spend_total": 1819,
-      "monthly_spend_avg": 76.0,
-      "revenue_ctt": 12326.0,
-      "revenue_ctt_avg": 514.0,
+      "gmv": 832014.0,
+      "gmv_avg": 34667.0,
+      "shipments": 13281,
+      "monthly_spend_total": 1758,
+      "monthly_spend_avg": 73.0,
+      "revenue_ctt": 11584.0,
+      "revenue_ctt_avg": 483.0,
       "annual": 6,
       "annual_rate": 25.0,
       "custom_domain": 16,
       "custom_domain_rate": 66.7,
       "first_payments": 19,
       "conversion_rate": 79.2,
-      "avg_days_to_fp": 25.0
+      "avg_days_to_fp": 29.0
+    },
+    "2026": {
+      "count": 91,
+      "gmv": 807.0,
+      "gmv_avg": 9.0,
+      "shipments": 39,
+      "monthly_spend_total": 209,
+      "monthly_spend_avg": 2.0,
+      "revenue_ctt": 1047.0,
+      "revenue_ctt_avg": 12.0,
+      "annual": 2,
+      "annual_rate": 2.2,
+      "custom_domain": 1,
+      "custom_domain_rate": 1.1,
+      "first_payments": 6,
+      "conversion_rate": 6.6,
+      "avg_days_to_fp": 21.0
     }
   },
   "plan_counts": {
-    "Corporate": 337,
-    "Corporate Plus": 16,
-    "Plus": 37,
+    "Corporate": 338,
+    "Plus": 39,
+    "Corporate Plus": 13,
     "Base": 30
   },
   "top_industries": {
-    "Artesanato": 58,
-    "Outros": 57,
-    "Vestuário": 37,
-    "Compras/Vendas a Retalho": 33,
-    "Acessórios": 28,
-    "Arte & Design": 27,
-    "Alimentação": 14,
-    "Bebidas alcoólicas": 13,
-    "Negócio": 12,
-    "Tecnologia": 11
+    "Outros": 59,
+    "Artesanato": 51,
+    "Vestuário": 40,
+    "Compras/Vendas a Retalho": 32,
+    "Acessórios": 26,
+    "Arte & Design": 24,
+    "Bebidas alcoólicas": 16,
+    "Alimentação": 13,
+    "Tecnologia": 13,
+    "Negócio": 12
   },
   "payment_methods": {
-    "Cartão Crédito": 39,
-    "MB Way": 44,
-    "Multibanco": 42,
-    "Transferência": 40
+    "Cartão Crédito": 40,
+    "MB Way": 42,
+    "Multibanco": 40,
+    "Transferência": 49
   },
   "top_stores": [
     {
@@ -235,6 +235,30 @@
       "paid_orders": 303,
       "is_annual": false,
       "monthly_spend": 39
+    },
+    {
+      "name": "Mercadinho Doce — Produtos para Pastelaria, Cake Design e Embalagens",
+      "cohort": 2020,
+      "industry": "Alimentação",
+      "plan": "Corporate",
+      "revenue_ctt": 2183.25,
+      "gmv": 170792.95,
+      "shipments": 5790,
+      "paid_orders": 5129,
+      "is_annual": true,
+      "monthly_spend": 310
+    },
+    {
+      "name": "Cunha&Vale Jóias",
+      "cohort": 2020,
+      "industry": "Joalharia",
+      "plan": "Corporate",
+      "revenue_ctt": 1872.06,
+      "gmv": 15636.05,
+      "shipments": 115,
+      "paid_orders": 162,
+      "is_annual": false,
+      "monthly_spend": 34
     },
     {
       "name": "Intelectual Editora",
@@ -273,16 +297,40 @@
       "monthly_spend": 27
     },
     {
-      "name": "NAI roupa interior",
+      "name": "BEJOO",
       "cohort": 2020,
-      "industry": "Vestuário intimo/Lingerie",
-      "plan": "Corporate",
-      "revenue_ctt": 1795.8,
-      "gmv": 240387.77,
-      "shipments": 6976,
-      "paid_orders": 6346,
+      "industry": "Beleza/Spa/Cuidados pessoais",
+      "plan": "Corporate Plus",
+      "revenue_ctt": 1784.28,
+      "gmv": 71083.66,
+      "shipments": 1561,
+      "paid_orders": 1536,
       "is_annual": true,
-      "monthly_spend": 336
+      "monthly_spend": 114
+    },
+    {
+      "name": "HMS Sports Consulting Lda - HMS Sports Store",
+      "cohort": 2020,
+      "industry": "Desporto/Recriação/Actividades",
+      "plan": "Corporate",
+      "revenue_ctt": 1767.51,
+      "gmv": 217065.31,
+      "shipments": 2138,
+      "paid_orders": 2330,
+      "is_annual": false,
+      "monthly_spend": 108
+    },
+    {
+      "name": "Digital Eletrónica - Comercio de Eletrónica.",
+      "cohort": 2021,
+      "industry": "Tecnologia",
+      "plan": "Corporate",
+      "revenue_ctt": 1708.47,
+      "gmv": 165832.37,
+      "shipments": 2289,
+      "paid_orders": 1717,
+      "is_annual": true,
+      "monthly_spend": 167
     },
     {
       "name": "Charme Biju Online",
@@ -290,47 +338,23 @@
       "industry": "Joalharia",
       "plan": "Corporate",
       "revenue_ctt": 1691.25,
-      "gmv": 104112.44,
+      "gmv": 104141.68,
       "shipments": 679,
-      "paid_orders": 3252,
+      "paid_orders": 3253,
       "is_annual": true,
       "monthly_spend": 49
     },
     {
-      "name": "Intimoda",
+      "name": "Vesthyrso",
       "cohort": 2020,
-      "industry": "Vestuário intimo/Lingerie",
+      "industry": "Vestuário",
       "plan": "Corporate",
-      "revenue_ctt": 1583.01,
-      "gmv": 54995.39,
-      "shipments": 1715,
-      "paid_orders": 1385,
-      "is_annual": false,
-      "monthly_spend": 94
-    },
-    {
-      "name": "Durães Online",
-      "cohort": 2020,
-      "industry": "Compras/Vendas a Retalho",
-      "plan": "Corporate",
-      "revenue_ctt": 1535.04,
-      "gmv": 21035.32,
-      "shipments": 555,
-      "paid_orders": 582,
+      "revenue_ctt": 1688.79,
+      "gmv": 251097.19,
+      "shipments": 3991,
+      "paid_orders": 3009,
       "is_annual": true,
-      "monthly_spend": 53
-    },
-    {
-      "name": "be gift - Ana Seipiao",
-      "cohort": 2020,
-      "industry": "Artigos para crianças",
-      "plan": "Corporate",
-      "revenue_ctt": 1496.91,
-      "gmv": 3766.98,
-      "shipments": 493,
-      "paid_orders": 148,
-      "is_annual": false,
-      "monthly_spend": 48
+      "monthly_spend": 223
     },
     {
       "name": "Pop*Manga Portugal",
@@ -345,64 +369,40 @@
       "monthly_spend": 142
     },
     {
-      "name": "Loja Fernando Daniel",
+      "name": "Companhia dos Colchões®",
       "cohort": 2020,
-      "industry": "Entretenimento",
+      "industry": "Mobiliário",
       "plan": "Corporate",
-      "revenue_ctt": 1420.65,
-      "gmv": 33642.72,
-      "shipments": 1080,
-      "paid_orders": 1083,
-      "is_annual": false,
-      "monthly_spend": 73
+      "revenue_ctt": 1472.31,
+      "gmv": 2669443.52,
+      "shipments": 1055,
+      "paid_orders": 7467,
+      "is_annual": true,
+      "monthly_spend": 81
     },
     {
-      "name": "Ofertas Originais",
+      "name": "Coiote Real - Loja Esóterica",
       "cohort": 2021,
       "industry": "Compras/Vendas a Retalho",
       "plan": "Corporate",
-      "revenue_ctt": 1405.89,
-      "gmv": 38426.68,
-      "shipments": 2662,
-      "paid_orders": 1957,
-      "is_annual": true,
-      "monthly_spend": 157
-    },
-    {
-      "name": "AMBikes",
-      "cohort": 2020,
-      "industry": "Acessórios",
-      "plan": "Corporate",
-      "revenue_ctt": 1402.2,
-      "gmv": 116367.76,
-      "shipments": 736,
-      "paid_orders": 106,
-      "is_annual": true,
-      "monthly_spend": 57
-    },
-    {
-      "name": "MercadoÁfrica",
-      "cohort": 2021,
-      "industry": "Compras/Vendas a Retalho",
-      "plan": "Corporate",
-      "revenue_ctt": 1339.47,
-      "gmv": 12876.47,
-      "shipments": 555,
-      "paid_orders": 306,
+      "revenue_ctt": 1435.41,
+      "gmv": 22175.08,
+      "shipments": 1276,
+      "paid_orders": 880,
       "is_annual": false,
-      "monthly_spend": 59
+      "monthly_spend": 84
     },
     {
-      "name": "Grow Store by Eliza®",
-      "cohort": 2020,
-      "industry": "Artesanato",
+      "name": "Dona Etiqueta®",
+      "cohort": 2021,
+      "industry": "Vestuário",
       "plan": "Corporate",
-      "revenue_ctt": 1319.79,
-      "gmv": 2884.11,
-      "shipments": 123,
-      "paid_orders": 143,
-      "is_annual": true,
-      "monthly_spend": 32
+      "revenue_ctt": 1431.72,
+      "gmv": 187035.78,
+      "shipments": 7324,
+      "paid_orders": 7407,
+      "is_annual": false,
+      "monthly_spend": 429
     }
   ],
   "sample_size": 420,
@@ -420,32 +420,22 @@
       },
       {
         "name": "Faturação e Pagamentos",
-        "count": 31,
-        "pct": 21,
+        "count": 29,
+        "pct": 19,
         "examples": [
-          "Cancelamento de contrato",
           "Vários preços no produto",
-          "Boa Noite Subscrevi o plano Anual Pus que deveria ser 195euros e foi me cobrado "
+          "Boa Noite Subscrevi o plano Anual Pus que deveria ser 195euros e foi me cobrado ",
+          "Configuração Easypay"
         ]
       },
       {
         "name": "Configurações e Backoffice",
-        "count": 11,
-        "pct": 7,
+        "count": 12,
+        "pct": 8,
         "examples": [
+          "Ativar a Proteção Avançada \n\n \n\n \n\n\n \n\n\n \n\n \n\n\n \n\n \nAtivar a Proteção Avançada c",
           "Levantamento de saldo",
-          "Crédito 50€",
-          "Ativar a Proteção Avançada \n\n \n\n \n\n\n \n\n\n \n\n \n\n\n \n\n \nAtivar a Proteção Avançada c"
-        ]
-      },
-      {
-        "name": "Templates e Design",
-        "count": 9,
-        "pct": 6,
-        "examples": [
-          "Problema com fonte",
-          "Deixa de correr riscos — melhora a tua visão a conduzir.      Proteção ocular + ",
-          "Recolha CTT não efetuada"
+          "Crédito 50€"
         ]
       },
       {
@@ -456,6 +446,16 @@
           "Produtos personalizados",
           "Devolva a vida às grelhas sujas em minutos com a potente escova de limpeza rotat",
           "Falha Partilha Facebook"
+        ]
+      },
+      {
+        "name": "Templates e Design",
+        "count": 8,
+        "pct": 5,
+        "examples": [
+          "Problema com fonte",
+          "Deixa de correr riscos — melhora a tua visão a conduzir.      Proteção ocular + ",
+          "Recolha CTT não efetuada"
         ]
       },
       {
@@ -470,12 +470,12 @@
       },
       {
         "name": "Outro",
-        "count": 33,
-        "pct": 22,
+        "count": 35,
+        "pct": 23,
         "examples": [
-          "Basta! Tábuas antigas estragam o sabor, desgastam facas e acumulam germes.O temp",
-          "A almofada ergonómica Derila! \n \n\n   Ideal para dormir de lado, de costas ou de ",
-          "Serviço de Email"
+          "Uma nova forma revolucionária de aliviar a dor no joelho. A joelheira Knee Strap",
+          "A TUA FACA É REALMENTE TÃO AFIADA?  Aço premium. 15°. Três facas para uma cozinh",
+          "Basta! Tábuas antigas estragam o sabor, desgastam facas e acumulam germes.O temp"
         ]
       }
     ],
